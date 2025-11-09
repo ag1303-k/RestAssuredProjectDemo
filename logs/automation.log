@@ -1,0 +1,20 @@
+2025-11-09 15:32:38 [main] INFO  com.apiframework.services.BaseService - Base URL set to: https://jsonplaceholder.typicode.com
+2025-11-09 15:32:38 [main] INFO  com.apiframework.services.BaseService - BaseService initialized successfully
+2025-11-09 15:32:38 [main] INFO  com.apiframework.services.UserService - Creating new user with Map data: John Doe
+2025-11-09 15:32:38 [main] INFO  com.apiframework.services.BaseService - ========== POST REQUEST ==========
+2025-11-09 15:32:38 [main] INFO  com.apiframework.services.BaseService - Endpoint: /users
+2025-11-09 15:32:41 [main] INFO  com.apiframework.services.BaseService - Response Status Code: 201
+2025-11-09 15:32:43 [main] INFO  com.apiframework.services.UserService - Fetching user with ID: 999
+2025-11-09 15:32:43 [main] INFO  com.apiframework.services.BaseService - ========== GET REQUEST ==========
+2025-11-09 15:32:43 [main] INFO  com.apiframework.services.BaseService - Endpoint: /users/999
+2025-11-09 15:32:43 [main] INFO  com.apiframework.services.BaseService - Response Status Code: 404
+2025-11-09 15:34:18 [main] INFO  com.apiframework.services.BaseService - Base URL set to: https://jsonplaceholder.typicode.com
+2025-11-09 15:34:18 [main] INFO  com.apiframework.services.BaseService - BaseService initialized successfully
+2025-11-09 15:34:19 [main] INFO  com.apiframework.services.UserService - Creating new user with Map data: John Doe
+2025-11-09 15:34:19 [main] INFO  com.apiframework.services.BaseService - ========== POST REQUEST ==========
+2025-11-09 15:34:19 [main] INFO  com.apiframework.services.BaseService - Endpoint: /users
+2025-11-09 15:34:23 [main] INFO  com.apiframework.services.BaseService - Response Status Code: 201
+2025-11-09 15:34:24 [main] INFO  com.apiframework.services.UserService - Fetching user with ID: 999
+2025-11-09 15:34:24 [main] INFO  com.apiframework.services.BaseService - ========== GET REQUEST ==========
+2025-11-09 15:34:24 [main] INFO  com.apiframework.services.BaseService - Endpoint: /users/999
+2025-11-09 15:34:25 [main] INFO  com.apiframework.services.BaseService - Response Status Code: 404

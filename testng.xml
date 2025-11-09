@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="REST Assured API Test Suite" parallel="methods" thread-count="2">
+    <listeners>
+        <listener class-name="com.apiframework.listeners.TestListener"/>
+    </listeners>
+
+    <!-- User API Tests using ReqRes.in (Easy to understand API) -->
+    <test name="User API Tests - ReqRes.in" preserve-order="true">
+        <classes>
+            <class name="com.apiframework.tests.UserAPITest"/>
+        </classes>
+    </test>
+</suite>
+
